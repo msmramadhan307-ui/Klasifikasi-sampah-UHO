@@ -1,0 +1,3 @@
+model;data;jumlah_gambar;akurasi;precision_macro;recall_macro;f1_macro;waktu_latih_detik;total_epoch;ukuran_model_MB;waktu_prediksi_ms_per_gambar;;
+MobileNetV2;uji20;1782;0.8961840628507295;0.8930771333206716;0.9019677284185156;0.8967405062447885;420;20;21.9;5.8;;
+ResNet50;uji20;1782;0.9259259259259259;0.9231605478111348;0.9301192851916437;0.9259278999950935;813;20;210.7;5.2;;
