@@ -21,7 +21,7 @@ if os.path.isdir(TRAIN_DIR):
     KELAS = sorted(d for d in os.listdir(TRAIN_DIR)
                    if os.path.isdir(os.path.join(TRAIN_DIR, d)))
 else:
-    KELAS = ["cardboard", "glass", "metal", "paper", "plastic", "trash"]
+    KELAS = ["battery", "biological", "cardboard", "glass", "metal", "paper", "plastic", "trash",]
 print("Kelas:", KELAS)
 
 # Praproses piksel milik tiap model (skalanya berbeda; jangan ditukar)
