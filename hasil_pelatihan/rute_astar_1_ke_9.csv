@@ -1,0 +1,12 @@
+Langkah,Dari_ID,Dari_Lokasi,Ke_ID,Ke_Lokasi,Jarak_Segmen_m,Jarak_Kumulatif_m
+1,1,HMJ MSP FPIK-UHO,2,Parkiran Fakultas Perikanan,77.0,77.0
+2,2,Parkiran Fakultas Perikanan,3,magang ppg,180.0,257.0
+3,3,magang ppg,4,Fakultas Matematika dan Ilmu Pengetahuan Alam (F-MIPA) UHO,240.0,497.0
+4,4,Fakultas Matematika dan Ilmu Pengetahuan Alam (F-MIPA) UHO,6,UPT BAHASA UHO,350.0,847.0
+5,6,UPT BAHASA UHO,14,Sekretariat KPH FH-UHO,450.0,1297.0
+6,14,Sekretariat KPH FH-UHO,13,TAMAN SETAPAK FIB UHO,300.0,1597.0
+7,13,TAMAN SETAPAK FIB UHO,12,"Librarycoffee, Universitas haluoleo",83.0,1680.0
+8,12,"Librarycoffee, Universitas haluoleo",11,Parkiran Dosen Manajemen UHO,120.0,1800.0
+9,11,Parkiran Dosen Manajemen UHO,10,Parkiran Dosen Akuntansi,130.0,1930.0
+10,10,Parkiran Dosen Akuntansi,8,Gedung Armada Sida,210.0,2140.0
+11,8,Gedung Armada Sida,9,Parkir Motor FHIL,33.0,2173.0
